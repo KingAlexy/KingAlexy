@@ -1,9 +1,8 @@
-
-<!--<div align="center">
-  <img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" alt="Contribution Banner" />
+<div align="center">
+  <img src="https://raw.githubusercontent.com/KingAlexy/KingAlexy/main/quest.gif.gif" width="460" alt="Pixel Quest Banner" />
   <h1>Hi 👋, I'm Uduak-Obong (KingAlexy)</h1>
   <h3>AI Engineer | Python & Backend Developer</h3>
-  <p>Building agentic workflows, RAG pipelines, and scalable backend web applications.</p>
+  <p>On a quest to build intelligent agents, RAG pipelines, and resilient backend systems.</p>
 </div>
 
 ---
@@ -11,7 +10,7 @@
 - 🔭 **Currently Building:** [job-saas](https://github.com/KingAlexy/job-saas) — an AI-powered job search platform using Django, LangChain agents, and Bright Data.
 - 🧠 **AI & Backend Focus:** Designing tool-calling LLM agents, hybrid RAG systems ([rag-fyp](https://github.com/KingAlexy/rag-fyp)), and async task pipelines.
 - 🎓 **Background:** Computer Engineering graduate (University of Uyo) transitioning deep into AI Engineering & backend systems.
-- 📫 **Reach Me:** Add your email or LinkedIn/X handle here
+- 📫 **Reach Me:** Add your email or X/LinkedIn link here
 - ⚡ **Fun Fact:** Always down for a game of football or debugging an LLM pipeline at 2 AM.
 
 ---
@@ -39,16 +38,3 @@
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-**KingAlexy/KingAlexy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
