@@ -10,7 +10,7 @@
 - 🔭 **Currently Building:** [job-saas](https://github.com/KingAlexy/job-saas) — an AI-powered job search platform using Django, LangChain agents, and Bright Data.
 - 🧠 **AI & Backend Focus:** Designing tool-calling LLM agents, hybrid RAG systems ([rag-fyp](https://github.com/KingAlexy/rag-fyp)), and async task pipelines.
 - 🎓 **Background:** Computer Engineering graduate (University of Uyo) transitioning deep into AI Engineering & backend systems.
-- 📫 **Reach Me:** Add your email or X/LinkedIn link here
+- 📫 **Reach Me:** (https://x.com/UduakAlex1)
 - ⚡ **Fun Fact:** Always down for a game of football or debugging an LLM pipeline at 2 AM.
 
 ---
