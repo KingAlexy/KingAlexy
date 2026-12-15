@@ -1,5 +1,6 @@
+
 <div align="center">
-  <img src="https://raw.githubusercontent.com/KingAlexy/KingAlexy/main/quest.gif.gif" width="460" alt="Pixel Quest Banner" />
+  <img src="https://media1.tenor.com/m/2uyENRmiUt0AAAAC/coding.gif" width="460" alt="Pixel Quest Banner" />
   <h1>Hi 👋, I'm Uduak-Obong (KingAlexy)</h1>
   <h3>AI Engineer | Python & Backend Developer</h3>
   <p>On a quest to build intelligent agents, RAG pipelines, and resilient backend systems.</p>
